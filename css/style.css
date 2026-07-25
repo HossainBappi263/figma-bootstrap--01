@@ -1,0 +1,64 @@
+/* All Common CSS file Start */
+*{
+    margin:0;
+    padding:0;
+    outline:0;
+    box-sizing:border-box;
+    font-family: "Jost", sans-serif;
+}
+ul, ol{
+    list-style-type:none;
+}
+a, a:hover{
+    text-decoration:none;
+    display:inline-block;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin:0;
+    padding:0;
+    outline:0.8;
+}
+/* All Common CSS file End */
+/* Header Part Start  */
+.nav-link{
+    font-size:14px;
+    font-weight:500;
+    color:#222;
+    position:relative;
+    padding:0 !important;
+    margin:15px;
+}
+.menuIcons{
+    display:flex;
+    column-gap:10px;
+    align-items:center;
+}
+.menuIcons i{
+    color:#222;
+}
+.nav-link::after{
+    position:absolute;
+    content:"";
+    width:0;
+    height:2px;
+    background:#222;
+    left:0;
+    bottom:0;
+    visibility:hidden;
+    opacity:0;
+    transition:0.4s;
+}
+.nav-link:hover.nav-link:after{
+    visibility:visible;
+    opacity:1; width:26px;
+}
+/* Header Part End */
+/* Banner Part Start */
+#bannerPart{
+    background:url(../images/bannerimg.png);
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+    padding:400px 0;
+}
+/* Banner Part End */
