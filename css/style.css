@@ -54,7 +54,7 @@ h1,h2,h3,h4,h5,h6,p{
 }
 /* Header Part End */
 /* Banner Part Start */
-#bannerPart{
+#bdannerPart{
     background:url(../images/bannerimg.png);
     background-repeat:no-repeat;
     background-size:cover;
