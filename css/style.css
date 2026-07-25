@@ -53,12 +53,3 @@ h1,h2,h3,h4,h5,h6,p{
     opacity:1; width:26px;
 }
 /* Header Part End */
-/* Banner Part Start */
-#bdannerPart{
-    background:url(../images/bannerimg.png);
-    background-repeat:no-repeat;
-    background-size:cover;
-    background-position:center;
-    padding:400px 0;
-}
-/* Banner Part End */
